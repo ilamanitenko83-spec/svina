@@ -1,0 +1,8 @@
+{"vertex":"myvisuals:hand_glow","fragment":"myvisuals:hand_glow","attributes":["Position","UV0"],
+"samplers":[{"name":"DepthSampler"}],
+"uniforms":[{"name":"ModelViewMat","type":"matrix4x4","count":16,"values":[1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1]},
+{"name":"ProjMat","type":"matrix4x4","count":16,"values":[1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1]},
+{"name":"GlowColor","type":"float","count":3,"values":[1,0.2,0.3]},
+{"name":"Texel","type":"float","count":2,"values":[0.001,0.001]},
+{"name":"Radius","type":"float","count":1,"values":[14]},
+{"name":"Power","type":"float","count":1,"values":[1]}]}

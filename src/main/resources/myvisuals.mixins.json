@@ -1,0 +1,1 @@
+{"required":true,"package":"visuals.mixin","compatibilityLevel":"JAVA_21","client":["ZoomMixin","LightMixin","SkyMixin","FogMixin","GuiMixin","CameraMixin","EntityMixin","SoundMixin","FatMixin","ItemPhysicsMixin","HandMixin","PostMixin","FireMixin","ScreenMixin"],"injectors":{"defaultRequire":1}}
